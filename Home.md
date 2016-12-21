@@ -7,3 +7,4 @@ To-do:
 * Basic plotting
 * Check that reproject() works on memory raster
 * interp() has this listed in docstring: "WARNING : For now, values are considered as known at the upper-left corner, whereas it should be in the centre of the cell." - Amaury to consider?
+* PEP8 conformity, e.g. spaces after commas
