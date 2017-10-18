@@ -10,6 +10,7 @@ To-do:
 * PEP8 conformity, e.g. spaces after commas
 * Test suite for coordinate transforms
 * Take into account no data value
+* Write a set of test scripts
 
 Also:
 * Logo?
