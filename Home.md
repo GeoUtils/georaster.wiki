@@ -9,6 +9,7 @@ To-do:
 * interp() has this listed in docstring: "WARNING : For now, values are considered as known at the upper-left corner, whereas it should be in the centre of the cell." - Amaury to consider?
 * PEP8 conformity, e.g. spaces after commas
 * Test suite for coordinate transforms
+* Take into account no data value
 
 Also:
 * Logo?
