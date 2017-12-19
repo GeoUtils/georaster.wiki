@@ -1,7 +1,7 @@
 Welcome to the georaster wiki!
 
 To-do:
-* Documentation (AJT in progress)
+* Documentation ~ including adding dummy data to package so that it can be used for examples
 * Decorators or setters/getters for class attributes?
 * Overloading functionality
 * Basic plotting
