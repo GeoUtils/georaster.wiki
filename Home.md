@@ -7,6 +7,7 @@ To-do:
 * Basic plotting
 * Check that reproject() works on memory raster
 * interp() has this listed in docstring: "WARNING : For now, values are considered as known at the upper-left corner, whereas it should be in the centre of the cell." - Amaury to consider?
+* check the coordinates again. Extent and self.coordinates are consistent, but might be a problem with read_single_band_subset, there is an inconsistency between the extent specified as input and the extent returned...
 * PEP8 conformity, e.g. spaces after commas
 * Test suite for coordinate transforms
 * Take into account no data value
