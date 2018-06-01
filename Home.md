@@ -12,6 +12,7 @@ To-do:
 * Test suite for coordinate transforms
 * Take into account no data value
 * Write a set of test scripts
+* Add option to create new georaster from inputs of a np.array and an existing georaster
 
 Also:
 * Logo?
